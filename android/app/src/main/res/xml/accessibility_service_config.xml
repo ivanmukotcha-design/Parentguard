@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Configuration du service d'accessibilité ParentGuard
+    Fichier : android/app/src/main/res/xml/accessibility_service_config.xml
+
+    Ce fichier définit les capacités du service d'accessibilité :
+    - écoute uniquement les changements de fenêtre (TYPE_WINDOW_STATE_CHANGED)
+    - léger et non intrusif
+    - ne lit pas le contenu des applications
+-->
+<accessibility-service
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:description="@string/accessibility_service_description"
+
+    android:accessibilityEventTypes="typeWindowStateChanged"
+
+    android:accessibilityFeedbackType="feedbackGeneric"
+
+    android:accessibilityFlags="flagDefault"
+
+    android:canRetrieveWindowContent="false"
+
+    android:notificationTimeout="100"
+
+    android:settingsActivity="com.parentguard.MainActivity" />

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Ressources de chaînes Android
+    android/app/src/main/res/values/strings.xml
+-->
+<resources>
+    <string name="app_name">ParentGuard</string>
+
+    <!--
+        Description affichée dans Paramètres → Accessibilité → ParentGuard
+        Doit expliquer clairement pourquoi l'accessibilité est nécessaire
+    -->
+    <string name="accessibility_service_description">
+        ParentGuard utilise ce service uniquement pour détecter quelle
+        application est actuellement ouverte, afin de bloquer les
+        applications verrouillées par le parent. Aucune donnée personnelle
+        n\'est collectée ni transmise.
+    </string>
+
+    <string name="foreground_service_notification_title">🔒 Contrôle parental actif</string>
+    <string name="foreground_service_notification_text">ParentGuard surveille les applications</string>
+    <string name="notification_channel_name">ParentGuard</string>
+    <string name="notification_channel_description">Service de contrôle parental actif</string>
+</resources>

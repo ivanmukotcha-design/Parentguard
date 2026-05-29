@@ -1,0 +1,46 @@
+name: parentguard
+description: Application de contrôle parental Android - Verrouillage d'applications.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Stockage local SQLite
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # State management MVVM
+  provider: ^6.1.1
+
+  # Session persistante
+  shared_preferences: ^2.2.2
+
+  # Hashage SHA-256 (mot de passe + PIN)
+  crypto: ^3.0.3
+
+  # Liste des applications installées Android
+  installed_apps: ^1.4.0
+
+  # Overlay plein écran par-dessus toutes les apps
+  flutter_overlay_window: ^0.3.0
+
+  # Foreground service + notification permanente
+  flutter_foreground_task: ^8.0.1
+
+  # Gestion des permissions Android
+  permission_handler: ^11.3.0
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
